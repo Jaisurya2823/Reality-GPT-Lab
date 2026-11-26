@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reality-gpt-lab"
+version = "0.1.0"
+description = "A hands-on, from-scratch GPT-2-style language model learning lab in PyTorch."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "JAI SURYA P." }]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2"]
+keywords = ["gpt", "transformer", "pytorch", "education", "language-model"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
